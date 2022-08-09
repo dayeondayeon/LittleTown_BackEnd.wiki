@@ -7,7 +7,7 @@
 - [[POST] 저장하기]()
 
 ## 🏠 이메일
-- [[POST] 이메일 작성하기]()
+- [[POST] 이메일 작성하기](https://github.com/dayeondayeon/LittleTown_BackEnd/wiki/%F0%9F%8F%A0-%EC%9D%B4%EB%A9%94%EC%9D%BC-%EC%9E%91%EC%84%B1%ED%95%98%EA%B8%B0)
 - [[GET] 이메일 목록 가져오기]()
 
 ## 🏠 옷장 관리
