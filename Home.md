@@ -16,4 +16,4 @@
 
 ## 🏠 창고
 - [[POST] 창고에 아이템 넣기]()
-- [[POST] 창고에서 아이템 꺼내기]()
+- [[POST] 창고에서 아이템 꺼내기](https://github.com/dayeondayeon/LittleTown_BackEnd/wiki/%F0%9F%8F%A0-%EC%B0%BD%EA%B3%A0%EC%97%90%EC%84%9C-%EC%95%84%EC%9D%B4%ED%85%9C-%EA%BA%BC%EB%82%B4%EA%B8%B0)
