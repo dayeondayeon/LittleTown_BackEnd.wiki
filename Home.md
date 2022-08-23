@@ -12,8 +12,8 @@
 
 ## 🏠 옷장 관리
 - [[POST] 옷장에 옷 넣기](https://github.com/dayeondayeon/LittleTown_BackEnd/wiki/%F0%9F%8F%A0-%EC%98%B7%EC%9E%A5%EC%97%90-%EC%98%B7-%EB%84%A3%EA%B8%B0)
-- [[GET] 옷장에서 옷 꺼내기]()
+- [[POST] 옷장에서 옷 꺼내기](https://github.com/dayeondayeon/LittleTown_BackEnd/wiki/%F0%9F%8F%A0-%EC%98%B7%EC%9E%A5%EC%97%90%EC%84%9C-%EC%98%B7-%EA%BA%BC%EB%82%B4%EA%B8%B0)
 
 ## 🏠 창고
 - [[POST] 창고에 아이템 넣기]()
-- [[GET] 창고에서 아이템 꺼내기]()
+- [[POST] 창고에서 아이템 꺼내기]()
